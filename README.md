@@ -3,7 +3,7 @@
 🎓 **Estudante de Licenciatura em Computação no IFTM** *(Uberlândia/MG)* e **Bolsista PIBID**  
 💼 **Em busca de oportunidade como Estagiário ou Júnior em Tecnologia / Desenvolvimento de Software**
 
-Tenho base sólida em lógica de programação, estruturas de dados, programação orientada a objetos e engenharia de software, com projetos práticos que vão do **desenvolvimento Back-end com Java & Spring Boot** à **análise de dados e Machine Learning com Python**, além de **interfaces Web**. Pela vivência acadêmica e no PIBID, uno facilidade de aprendizado técnico com boa comunicação, organização e trabalho em equipe.
+Tenho base sólida em lógica de programação, estruturas de dados, programação orientada a objetos e engenharia de software, com projetos práticos que vão do **desenvolvimento Back-end com Java & Spring Boot** à **análise de dados e Machine Learning com Python**, além de **interfaces Web**. Pela vivência acadêmica e no PIBID, facilidade de aprendizado técnico com boa comunicação, organização e trabalho em equipe.
 
 ---
 
