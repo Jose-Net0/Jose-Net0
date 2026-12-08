@@ -20,8 +20,6 @@ Tenho base sólida em lógica de programação, estruturas de dados, programaç�
 
 ## 🚀 Projetos em Destaque no Portfólio
 
-> Confira a vitrine interativa completa, com filtros, prévias visuais e sincronização automática com o GitHub em **[jose-net0.github.io](https://jose-net0.github.io/)**.
-
 | Projeto | Tecnologias Principais | O que foi desenvolvido |
 | :--- | :---: | :--- |
 | [**Bibliotecar (`Projeto-Biblioteca`)**](https://github.com/Jose-Net0/Projeto-Biblioteca) | `Java 21` • `Spring Boot 3.5` • `JWT` • `Docker` | Sistema web completo (API REST + SPA adaptativa para Admin, Bibliotecário e Aluno) com 10 casos de uso (`UC001`–`UC010`), Flyway, MySQL/H2, relatórios em PDF/Excel, Swagger e CI no GitHub Actions |
